@@ -1,0 +1,19 @@
+{
+  "name": "digikala-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "swiper": "^14.5.0",
+    "vite": "^8.4.5"
+  }
+}
